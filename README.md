@@ -15,7 +15,7 @@
 
 ## 📌 Project Overview
 
-This project analyzes sales transaction data to uncover performance trends across products, regions, and salespersons — turning raw numbers into a clean, interactive Excel dashboard for **data-driven business decisions**.
+This project analyzes sales transaction data to uncover performance trends across products, regions, and salespersons, turning raw numbers into a clean, interactive Excel dashboard for **data-driven business decisions**.
 
 ---
 
@@ -23,8 +23,9 @@ This project analyzes sales transaction data to uncover performance trends acros
 
 | KPI | Description |
 |---|---|
-| 💰 **Total Sales** | Overall revenue generated |
-| 📈 **Total Profit** | Net profit across all sales |
+| 💰 **Total Sales** | 142.5M |
+| 📈 **Total Profit** | 27.8M |
+| 📊 **Profit Margin** | About 20% |
 | 📦 **Total Orders** | Number of orders placed |
 | 🔢 **Total Quantity** | Units sold |
 
@@ -32,12 +33,14 @@ This project analyzes sales transaction data to uncover performance trends acros
 
 ## ✨ Dashboard Features
 
-- 📌 Dynamic KPI cards (Total Sales, Total Profit, Total Orders, Total Quantity)
-- 🎛️ Interactive slicers
+- 📌 Dynamic KPI cards
+- 🎛️ Slicers for Month, Category and Region
 - 📅 Monthly sales trend analysis
 - 🌍 Regional sales analysis
 - 🏷️ Category-wise profit analysis
-- 🧑‍💼 Salesperson performance analysis
+- 📦 Top 5 products by sales
+- 🧑‍💼 Top 5 salespersons by sales
+- 📝 Executive Summary box
 
 ---
 
@@ -65,9 +68,10 @@ This project analyzes sales transaction data to uncover performance trends acros
 
 ## 🔍 Key Insights
 
-- 🏆 Identified top-performing products and salespersons
-- 🌍 Analyzed regional sales performance
-- 📅 Tracked monthly sales trends and profit contribution
+- 🌍 East is the top region by sales (39.8M), West is the lowest (25.6M)
+- 🏷️ Accessories gives 59% of total profit
+- 🏆 Mouse is the top product by sales (28.4M)
+- 🧑‍💼 Aman is the top salesperson (29.0M)
 
 ---
 
